@@ -41,5 +41,15 @@
                                   "updateVerified":  true,
                                   "updateFailed":  true
                               }
-               }
+               },
+    "tizenTv":  {
+                    "versionCode":  1000099,
+                    "versionName":  "1.0.0",
+                    "wgtUrl":  "https://knightflix.in/downloads/test/tizen-tv/1.0.0/KnightFlixTV-Tizen-1.0.0-debug.wgt",
+                    "wgtSha256":  "69eb9fa5a199da97d5f4df1e64d430383a2a90ab039da97383323fc2c4b204c9",
+                    "packageId":  "KFlixTVDbg",
+                    "appId":  "KFlixTVDbg.KnightFlixTVDebug",
+                    "minVersionCode":  100,
+                    "updateRequired":  false
+                }
 }
