@@ -22,12 +22,12 @@
                     "updateRequired":  true
                 },
     "androidTv":  {
-                      "versionCode":  1000399,
-                      "versionName":  "1.0.3",
-                      "apkUrl":  "https://knightflix.in/downloads/android-tv/1.0.3/KnightFlixTV-1.0.3.apk",
-                      "apkSha256":  "3c2f693ba7ae0f1c2524ff3c98b5792b938c8597bb7ae1569d09a3bd578aaeed",
+                      "versionCode":  1000499,
+                      "versionName":  "1.0.4",
+                      "apkUrl":  "https://knightflix.in/downloads/android-tv/1.0.4/KnightFlixTV-1.0.4.apk",
+                      "apkSha256":  "7608c849287797e768733f0af795bb9668615b987537675839bb11a399171600",
                       "minVersionCode":  399,
-                      "updateRequired":  true
+                      "updateRequired":  false
                   },
     "gotify":  {
                    "enabled":  true,
