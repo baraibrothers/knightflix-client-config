@@ -27,7 +27,7 @@
                       "apkUrl":  "https://knightflix.in/downloads/android-tv/1.0.4/KnightFlixTV-1.0.4.apk",
                       "apkSha256":  "7608c849287797e768733f0af795bb9668615b987537675839bb11a399171600",
                       "minVersionCode":  399,
-                      "updateRequired":  false
+                      "updateRequired":  true
                   },
     "gotify":  {
                    "enabled":  true,
